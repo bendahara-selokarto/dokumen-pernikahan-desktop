@@ -1,0 +1,32 @@
+# Build outputs
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider / VS Code
+.idea/
+.vscode/
+
+# NuGet
+packages/
+
+# OS files
+Thumbs.db
+Desktop.ini
+
+# SQLite
+*.db
+*.db-shm
+*.db-wal
+
+# Generated Word outputs (keep Templates/*.docx)
+Output/
+**/Output/
+Templates/Output_*.docx
+*.tmp
