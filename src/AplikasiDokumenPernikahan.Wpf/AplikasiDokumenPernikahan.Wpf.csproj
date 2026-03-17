@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\\PernikahanApp.Application\\PernikahanApp.Application.csproj" />
+    <ProjectReference Include="..\\PernikahanApp.Infrastructure\\PernikahanApp.Infrastructure.csproj" />
+  </ItemGroup>
+
+  <!-- Reuse repo-level templates and copy them into the WPF app output/publish folder. -->
+  <ItemGroup>
+    <Content Include="..\\..\\Templates\\**\\*.docx" Link="Templates\\%(RecursiveDir)%(Filename)%(Extension)">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </Content>
+  </ItemGroup>
+
+</Project>

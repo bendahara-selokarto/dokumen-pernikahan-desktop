@@ -1,3 +1,7 @@
 <Solution>
-  <Project Path="AplikasiDokumenPernikahan.csproj" />
+  <Project Path="src/AplikasiDokumenPernikahan.Wpf/AplikasiDokumenPernikahan.Wpf.csproj" />
+  <Project Path="src/PernikahanApp.Domain/PernikahanApp.Domain.csproj" />
+  <Project Path="src/PernikahanApp.Application/PernikahanApp.Application.csproj" />
+  <Project Path="src/PernikahanApp.Infrastructure/PernikahanApp.Infrastructure.csproj" />
+  <Project Path="tests/PernikahanApp.Application.Tests/PernikahanApp.Application.Tests.csproj" />
 </Solution>
