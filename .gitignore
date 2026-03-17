@@ -20,6 +20,11 @@ packages/
 Thumbs.db
 Desktop.ini
 
+# Office temporary files
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
 # SQLite
 *.db
 *.db-shm

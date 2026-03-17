@@ -22,6 +22,10 @@ Unit test fokus di layer `Application` (tanpa WinForms/SQLite/OpenXML):
 dotnet test .\tests\PernikahanApp.Application.Tests\PernikahanApp.Application.Tests.csproj
 ```
 
+## Referensi Domain
+
+Simpan bahan referensi dunia nyata (format administrasi Word/Excel/PDF) di `referensi/`. Template runtime yang dipakai aplikasi tetap di `Templates/`.
+
 ## Catatan Data
 
 - Database disimpan di `%LocalAppData%\AplikasiDokumenPernikahan\pernikahan.db`.
